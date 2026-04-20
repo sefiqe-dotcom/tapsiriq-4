@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>İstifadəçi Qeydiyyat Formu</title>
+    <style>
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .radio-check-group label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Qeydiyyat Formu</h2>
+
+    <form action="#">
+        <div class="form-group">
+            <label for="ad">Ad:</label>
+            <input type="text" id="ad" name="ad" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="sifre">Şifrə:</label>
+            <input type="password" id="sifre" name="sifre" required>
+        </div>
+
+        <div class="form-group">
+            <label for="yas">Yaş:</label>
+            <input type="number" id="yas" name="yas" min="1" max="100">
+        </div>
+
+        <div class="form-group">
+            <label for="dogum_tarixi">Doğum tarixi:</label>
+            <input type="date" id="dogum_tarixi" name="dogum_tarixi">
+        </div>
+
+        <div class="form-group">
+            <label for="seher">Şəhər:</label>
+            <select id="seher" name="seher">
+                <option value="baku">Bakı</option>
+                <option value="sumqayit">Sumqayıt</option>
+                <option value="ganja">Gəncə</option>
+            </select>
+        </div>
+
+        <div class="form-group radio-check-group">
+            <label>Cins:</label><br>
+            <input type="radio" id="kisi" name="cins" value="kisi">
+            <label for="kisi">Kişi</label>
+            <input type="radio" id="qadin" name="cins" value="qadin">
+            <label for="qadin">Qadın</label>
+        </div>
+
+        <div class="form-group radio-check-group">
+            <label>Maraqlar:</label><br>
+            <input type="checkbox" id="idman" name="maraq" value="idman">
+            <label for="idman">İdman</label>
+            <input type="checkbox" id="musiqi" name="maraq" value="musiqi">
+            <label for="musiqi">Musiqi</label>
+            <input type="checkbox" id="kitab" name="maraq" value="kod yazmaq">
+            <label for="kitab">Kitab oxumaq</label>
+        </div>
+
+        <div class="form-group">
+            <label for="haqqinda">Haqqında:</label>
+            <textarea id="haqqinda" name="haqqinda" rows="4" cols="30" placeholder="Özünüz barədə məlumat yazın..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <button type="submit">Göndər</button>
+            <button type="reset">Təmizlə</button>
+        </div>
+    </form>
+
+</body>
+</html>
