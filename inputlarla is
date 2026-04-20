@@ -72,8 +72,8 @@
             <label for="idman">İdman</label>
             <input type="checkbox" id="musiqi" name="maraq" value="musiqi">
             <label for="musiqi">Musiqi</label>
-            <input type="checkbox" id="kitab" name="maraq" value="kod yazmaq">
-            <label for="kitab">Kitab oxumaq</label>
+            <input type="checkbox" id="kod yazmaq" name="maraq" value="kod yazmaq">
+            <label for="kitab">Kod yazmaq </label>
         </div>
 
         <div class="form-group">
